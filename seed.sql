@@ -1,7 +1,7 @@
 INSERT INTO users (username, email, password) VALUES
-('john_doe', 'john@example.com', 'password123'),
-('jane_smith', 'jane@example.com', 'password456'),
-('alice_wonder', 'alice@example.com', 'password789');
+('john_doe', 'john@gmail.com', 'password123'),
+('jane_smith', 'jane@gmail.com', 'password456'),
+('alice_wonder', 'alice@gmail.com', 'password789');
 
 INSERT INTO categories (user_id, name, type) VALUES
 (1, 'Salary', 'income'),
